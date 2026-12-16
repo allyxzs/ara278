@@ -1,0 +1,8 @@
+[package]
+name="ara278"
+version="1.0.0"
+edition="2021"
+description="ARA 278 Startups & Founders — pitches fictícios, mentorias e métricas locais"
+license="MIT"
+
+[dependencies]
