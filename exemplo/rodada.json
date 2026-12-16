@@ -1,0 +1,49 @@
+{
+  "startups": [
+    {
+      "nome": "Aula Viva",
+      "setor": "edtech",
+      "estagio": "seed",
+      "clientes": 1250,
+      "crescimento_pct": 12,
+      "receita_mensal": 61000,
+      "pedido": "parcerias com escolas",
+      "oferta": "conteúdo",
+      "token": "token-ficticio-nao-usar-123"
+    },
+    {
+      "nome": "VerdePay",
+      "setor": "fintech",
+      "estagio": "pré-seed",
+      "clientes": 310,
+      "crescimento_pct": 31,
+      "receita_mensal": 9800,
+      "pedido": "regulação e risco",
+      "oferta": "API"
+    }
+  ],
+  "mentores": [
+    {
+      "nome": "Sofia Prado",
+      "especialidades": [
+        "parcerias",
+        "escolas"
+      ],
+      "estagios": [
+        "seed"
+      ],
+      "horas_mes": 6
+    },
+    {
+      "nome": "Rafael Norma",
+      "especialidades": [
+        "regulação",
+        "risco"
+      ],
+      "estagios": [
+        "pré-seed"
+      ],
+      "horas_mes": 5
+    }
+  ]
+}
