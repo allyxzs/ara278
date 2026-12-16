@@ -1,0 +1,12 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Testes, demo, gráfico e exemplo (offline)
+        run: |
+          chmod +x bin/ara278
+          make check
