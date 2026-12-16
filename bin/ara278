@@ -1,0 +1,8 @@
+#!/bin/sh
+# Lançador do ARA 278: usa o binário de release ou compila com cargo (sem crates externas).
+set -eu
+RAIZ=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$RAIZ/target/release/ara278"
+if [ -x "$BIN" ]; then exec "$BIN" "$@"; fi
+cd "$RAIZ"
+exec cargo run --release --quiet -- "$@"
